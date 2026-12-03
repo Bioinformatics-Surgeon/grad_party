@@ -428,19 +428,23 @@
       margin-top: 7px
     }
 
-    .rsvp {
+    .rsvp,
+    .live {
       text-align: center
     }
 
-    .rsvp .lead {
+    .rsvp .lead,
+    .live .lead {
       margin: auto
     }
 
-    .rsvp .actions {
+    .rsvp .actions,
+    .live .actions {
       margin-top: 22px
     }
 
-    .rsvp .fine {
+    .rsvp .fine,
+    .live .fine {
       font-size: .8rem;
       color: var(--muted);
       margin: 15px auto 0
@@ -516,7 +520,8 @@
     }
 
     @media(max-width:380px) {
-      .navlinks a:first-child {
+      .navlinks a[href="#schedule"],
+      .navlinks a[href="#details"] {
         display: none
       }
 
@@ -581,7 +586,7 @@
   <header class="hero" id="top">
     <div class="wrap">
       <nav class="nav" aria-label="Main navigation"><span class="brand">Class of 2026 &nbsp; / &nbsp; Atlanta</span>
-        <div class="navlinks"><a href="#schedule">Schedule</a><a href="#details">Details</a><a href="#rsvp">RSVP</a>
+        <div class="navlinks"><a href="#live">Watch live</a><a href="#schedule">Schedule</a><a href="#details">Details</a><a href="#rsvp">RSVP</a>
         </div>
       </nav>
       <svg class="crest" viewBox="0 0 100 78" fill="none" aria-hidden="true">
@@ -617,6 +622,16 @@
     </div>
   </header>
   <main>
+    <section class="section band live" id="live">
+      <div class="wrap">
+        <p class="eyebrow">Can't be there in person?</p>
+        <h2>Watch me graduate live.</h2>
+        <p class="lead">Georgia Tech streams its commencement ceremonies online, so you can cheer me on from anywhere.</p>
+        <div class="actions"><a class="btn dark" href="https://commencement.gatech.edu/live" target="_blank"
+            rel="noopener noreferrer">Watch the livestream</a></div>
+        <p class="fine">The stream opens on Georgia Tech's commencement site shortly before the ceremony begins.</p>
+      </div>
+    </section>
     <section class="section" id="schedule">
       <div class="wrap two">
         <div>
